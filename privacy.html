@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>체크파트너(CheckPartner) 개인정보처리방침</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      line-height: 1.7;
+      color: #1f2937;
+      background: #f9fafb;
+      margin: 0;
+      padding: 24px 16px 64px;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 32px 24px;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+    }
+    h1 { font-size: 1.6rem; margin: 0 0 8px; color: #111827; }
+    .meta { color: #6b7280; font-size: 0.9rem; margin-bottom: 24px; }
+    h2 { font-size: 1.15rem; margin-top: 28px; color: #1d4ed8; border-bottom: 1px solid #e5e7eb; padding-bottom: 6px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .box {
+      background: #f3f4f6;
+      border-radius: 8px;
+      padding: 14px 16px;
+      font-size: 0.93rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>체크파트너(CheckPartner) 개인정보처리방침</h1>
+    <p class="meta">시행일: 2026년 12월 27일 · 대상 앱: 체크파트너 (패키지명: com.checkpartner.app)</p>
+
+    <p>
+      체크파트너(이하 "앱")는 이용자의 개인정보를 중요하게 생각하며 「개인정보 보호법」 및 Google Play 사용자 데이터 정책을 준수합니다.
+      본 방침은 앱이 어떤 데이터를 어떻게 처리·보관·파기하는지 안내합니다.
+    </p>
+
+    <h2>1. 수집 및 처리하는 정보 항목</h2>
+    <p>현재 버전의 앱은 별도의 외부 회원 서버를 운영하지 않으며, 이용자가 입력한 모든 업무 데이터는 <strong>이용자 기기 내부(로컬 저장소)</strong>에만 저장됩니다.</p>
+    <ul>
+      <li><strong>사업자 조회 및 즐겨찾기 정보</strong>: 이용자가 직접 입력하거나 스캔한 사업자등록번호(10자리), 거래처명, 국세청 공개 상태 조회 결과</li>
+      <li><strong>장부 및 영수증 데이터</strong>: 수입/지출 금액, 적요, 거래일, 카테고리, 미수금(입금 예정일), 과세 방식, 이용자가 첨부한 영수증 이미지</li>
+      <li><strong>앱 설정 정보</strong>: 선택한 과세유형, 거래처 자동 감시 알림 설정 여부, OCR 이용 횟수</li>
+    </ul>
+
+    <h2>2. 권한 사용 목적 및 처리 방식</h2>
+    <ul>
+      <li><strong>카메라(CAMERA)</strong>:
+        <ul>
+          <li><em>사업자등록증·명함 스캔</em>: 기기 내(온디바이스) ML Kit OCR로 메모리 프레임에서 사업자등록번호 10자리만 추출하며, <strong>사진은 기기에 저장되거나 외부로 전송되지 않습니다.</strong></li>
+          <li><em>영수증 촬영</em>: 이용자가 직접 촬영한 영수증 이미지를 기기 내부 앱 전용 저장소에 보관하고, 온디바이스 OCR로 금액·날짜·상호를 추출합니다.</li>
+        </ul>
+      </li>
+      <li><strong>알림(POST_NOTIFICATIONS)</strong>: 이용자가 '거래처 휴·폐업 자동 감시 알림'을 직접 켠 경우, 즐겨찾기 거래처의 상태 변동 안내를 기기 로컬 알림으로 발송하기 위해 사용합니다.</li>
+      <li><strong>인터넷(INTERNET)</strong>: 이용자가 요청하거나 허용한 사업자등록번호의 휴·폐업 상태를 공공데이터포털(국세청 오픈 API)에 조회하기 위해 사용합니다.</li>
+    </ul>
+
+    <h2>3. 외부 전송 및 제3자 제공</h2>
+    <ul>
+      <li><strong>국세청 사업자등록정보 상태조회 API(공공데이터포털)</strong>: 사업자등록번호 조회 시 해당 사업자등록번호(10자리)만 API 요청으로 전송되며, 이용자의 장부·영수증·개인 식별정보는 전송되지 않습니다.</li>
+      <li><strong>세무 패키지(ZIP) 및 엑셀(.xlsx) 내보내기</strong>: 파일은 100% 기기 내에서 생성되며, 이용자가 직접 Android 공유 시트 또는 파일 저장을 통해 선택한 대상에게만 전달됩니다. 공유용 임시 파일은 다음 내보내기 시 자동 삭제됩니다.</li>
+      <li>앱은 이용자의 개인정보를 제3자에게 판매하거나 마케팅 목적으로 제공하지 않습니다.</li>
+    </ul>
+
+    <h2>4. 보유 기간 및 파기 방법</h2>
+    <ul>
+      <li>장부·즐겨찾기·영수증 이미지는 이용자가 앱 내에서 개별 삭제하거나 <strong>앱을 삭제(또는 기기 설정에서 앱 데이터 삭제)</strong>할 때 즉시 영구 파기됩니다.</li>
+      <li>별도 서버에 데이터를 보관하지 않으므로, 앱 삭제 시 모든 데이터가 기기에서 완전히 제거됩니다.</li>
+    </ul>
+
+    <h2>5. 이용자의 권리</h2>
+    <p>이용자는 언제든지 앱 내에서 등록한 거래처, 장부 항목, 첨부 영수증 이미지를 조회·수정·삭제할 수 있으며, 기기 설정에서 카메라 및 알림 권한을 철회할 수 있습니다.</p>
+
+    <h2>6. 아동의 개인정보 보호</h2>
+    <p>본 앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
+
+    <h2>7. 개인정보 보호책임자 및 문의처</h2>
+    <div class="box">
+      <p style="margin:0;">
+        <strong>서비스명</strong>: 체크파트너 (CheckPartner)<br />
+        <strong>개인정보 보호책임자</strong>: 정광일<br />
+        <strong>문의 이메일</strong>: <a href="mailto:galofer2@gmail.com">galofer2@gmail.com</a>
+      </p>
+    </div>
+
+    <h2>8. 방침의 변경</h2>
+    <p>법령 변경 또는 기능 추가(소셜 로그인 서버 연동, 인앱 결제, 광고 등)로 본 방침이 개정되는 경우, 앱 내 공지 또는 본 페이지를 통해 사전 안내합니다.</p>
+  </main>
+</body>
+</html>
